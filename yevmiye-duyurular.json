@@ -1,5 +1,28 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-21",
-  "items": []
+  "items": [
+    {
+      "id": "duyuru_tesekkur_20261221",
+      "category": "duyuru",
+      "audiences": ["all"],
+      "audience": "all",
+      "date": "2026-12-21",
+      "pinned": true,
+      "title": "Uygulamayı Yüklediğiniz İçin Teşekkür Ederim",
+      "summary": "Önerilerinizi lütfen geri bildirim bölümü üzerinden bildirin.",
+      "sections": [
+        {
+          "heading": "Görüş ve Önerileriniz",
+          "title": "Görüş ve Önerileriniz",
+          "paragraphs": [
+            "Uygulamayı yüklediğiniz için teşekkür ederim. Önerilerinizi lütfen geri bildirim ile bildirin.",
+            "Diğer sekmesindeki PRO İşlemleri kartı altında yer alan Öneri / Hata Bildir kutusundan görüşlerinizi doğrudan iletebilirsiniz."
+          ]
+        }
+      ],
+      "ctaTab": "ayarlar",
+      "ctaLabel": "Geri Bildirim Ekranına Git"
+    }
+  ]
 }
