@@ -1,28 +1,30 @@
-{
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-21",
-  "items": [
     {
-      "id": "duyuru_tesekkur_20261221",
+      "id": "duyuru-2026-12-21-tis-kullanim-rehberi",
       "category": "duyuru",
-      "audiences": ["all"],
-      "audience": "all",
+      "audience": "worker_kcp",
       "date": "2026-12-21",
       "pinned": true,
-      "title": "Uygulamayı Yüklediğiniz İçin Teşekkür Ederim",
-      "summary": "Önerilerinizi lütfen geri bildirim bölümü üzerinden bildirin.",
+      "title": "TİS & İşçi Maaş Ekranı Nasıl Kullanılır? (Hızlı Rehber)",
+      "summary": "Hesaba yatan net maaş ve %6 üzeri enflasyon farkı (şu an tahmini %4,5) girişiyle saniyeler içinde doğru hesaplama adımları.",
+      "body": [
+        "1) Şu Anki Net Maaş: Bordro detayıyla uğraşmanıza gerek yoktur. Banka hesabınıza en son yatan standart net maaşınızı (tediye ve ikramiye hariç) 'Şu Anki Net Maaş' kutusuna yazıp kurumunuzu ve bordro ayınızı seçin.",
+        "2) Enflasyon Farkı (%6 Üzeri Kısım): Bu alana toplam 6 aylık enflasyonu değil, toplu sözleşmedeki %6 dilimini aşan farkı yazın. Şu anki beklentiye göre tahmini fark %4,5 civarındadır (örneğin toplam enflasyon %10,5 ise buraya 4,5 yazılır).",
+        "3) Sözleşme Zammı ve Takvim: 'TİS Oranı Gir' seçeneğinden beklediğiniz yeni dönem zam oranlarını girerek zamlı net maaşınızı, geriye dönük toplu farkınızı ve tediye/ikramiye takviminizi hemen altta inceleyebilirsiniz."
+      ],
       "sections": [
         {
-          "heading": "Görüş ve Önerileriniz",
-          "title": "Görüş ve Önerileriniz",
-          "paragraphs": [
-            "Uygulamayı yüklediğiniz için teşekkür ederim. Önerilerinizi lütfen geri bildirim ile bildirin.",
-            "Diğer sekmesindeki PRO İşlemleri kartı altında yer alan Öneri / Hata Bildir kutusundan görüşlerinizi doğrudan iletebilirsiniz."
-          ]
+          "heading": "1. Şu Anki Net Maaş Girişi",
+          "body": "Hesabınıza en son yatan standart aylık net maaşınızı (tediye veya ikramiye ödemeleri hariç) 'Şu Anki Net Maaş' kutusuna yazın, ardından kurumunuzu ve bordro ayınızı seçin."
+        },
+        {
+          "heading": "2. Enflasyon Farkı Nasıl Yazılır?",
+          "body": "Enflasyon kutusuna toplam enflasyonu değil, sözleşmedeki %6'lık dilimin üzerinde oluşan fark yüzdesini yazın. Şu anki tahmini fark %4,5 civarındadır (toplam 6 aylık enflasyon %10,5 gerçekleşirse %6 üzerindeki kısım olan 4,5 girilir)."
+        },
+        {
+          "heading": "3. Yeni Sözleşme Zammı ve Takvim",
+          "body": "'TİS Oranı Gir' sekmesinden yeni sözleşme zam tahmininizi girerek zamlı maaş, geriye dönük fark, 13 günlük tediye ve 30 günlük ikramiye hesabını tek ekranda görebilirsiniz."
         }
       ],
-      "ctaTab": "ayarlar",
-      "ctaLabel": "Geri Bildirim Ekranına Git"
-    }
-  ]
-}
+      "ctaLabel": "TİS & Maaş Ekranını Aç",
+      "ctaTab": "tis"
+    },
