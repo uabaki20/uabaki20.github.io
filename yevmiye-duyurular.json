@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T21:35:00+03:00",
+  "updatedAt": "2026-12-22T21:40:00+03:00",
   "items": [
+    {
+      "id": "duyuru-2026-12-22-asgari-ucret-2027",
+      "category": "duyuru",
+      "audience": "all",
+      "date": "2026-12-22",
+      "pinned": true,
+      "title": "📢 2027 Asgari Ücret Açıklandı: Maaşlara Vergi İstisnası Etkisi",
+      "summary": "2027 asgari ücreti Net 36.521 TL (Brüt 42.965,88 TL) oldu. Ocak–Haziran aylık vergi istisnası 5.804,26 TL'ye yükseldi.",
+      "body": [
+        "1) 2027 Asgari Ücret: Net 36.521,00 TL (Brüt karşılığı: 42.965,88 TL) olarak açıklandı.",
+        "2) Maaşınıza Etkisi: Asgari ücret artışı toplu sözleşmeli çalışanların günlük yevmiyesine doğrudan zam eklemez; ancak her ay maaşınızdan düşülen vergi istisnasını büyütür.",
+        "3) 2027 Aylık Vergi İstisnası: Ocak–Haziran döneminde aylık toplam istisna 4.462 TL'den 5.804,26 TL'ye (+1.342 TL avantaj), Temmuz'da 6.586,61 TL'ye, Ağustos–Aralık döneminde ise 7.630,31 TL'ye çıkar. Ocak ayında vergi diliminin %15'e sıfırlanmasıyla birlikte enflasyon zammı öncesinde bile net maaşı yukarı taşır.",
+        "4) Uygulama Güncellemesi: v4.8.4 sürümüyle 2027 vergi istisnaları ve kuruma özel şablonlu yeni Mutemet Bordro Hesabı modülü uygulamaya eklendi."
+      ]
+    },
     {
       "id": "duyuru-2026-12-21-tis-kullanim-rehberi",
       "category": "duyuru",
