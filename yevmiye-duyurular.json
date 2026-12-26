@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T21:40:00+03:00",
+  "updatedAt": "2026-12-26T16:45:00+03:00",
   "items": [
+    {
+      "id": "duyuru-2026-12-26-v493-sigorta-ve-kcp-takvimi",
+      "category": "duyuru",
+      "audience": "worker_kcp",
+      "date": "2026-12-26",
+      "pinned": true,
+      "title": "2027 KÇP / Enflasyon Takvimi ve v4.9.3 Bordro Yenilikleri",
+      "summary": "v4.9.3 sürümüyle GVK Md. 63 hayat/şahıs sigortası vergi indirimi ve ileri tarihli kredi planlama eklendi; 6 aylık enflasyon farkı ve 2027 tediye takvimi takipte.",
+      "body": [
+        "1) GVK Md. 63 Sigorta Vergi İndirimi (v4.9.3): Ek Kazanç & Kesintiler bölümüne Hayat (%50) ve Şahıs/Özel Sağlık (%100) sigortası prim indirimi eklendi.",
+        "2) İleri Tarihli Kredi & Masraf Düşümü (v4.9.3): Kredi simülatörüne ileri başlangıç ayı ve dosya/sigorta masrafı düşülmüş net kasa girişi eklendi.",
+        "3) Enflasyon Farkı & 2027 Takvimi: 6 aylık kesin enflasyon farkı Ocak ilk haftasında Aralık TÜFE verisiyle, 2027 ilave tediye tarihleri ise Cumhurbaşkanı Kararı yayımlandığında netleşecektir."
+      ],
+      "sections": [
+        {
+          "heading": "1. Hayat ve Şahıs Sigortası Vergi İndirimi (GVK Md. 63)",
+          "body": "Yevmiye+ v4.9.3 güncellemesiyle kendiniz, eşiniz veya çocuklarınız için ödediğiniz hayat sigortası priminin %50'si ile şahıs/özel sağlık sigortası priminin %100'ü (aylık brüt ücretin %15'i ve yıllık brüt asgari ücret tavanını aşmamak üzere) gelir vergisi matrahından ve kümülatif vergi devrinden otomatik düşülür."
+        },
+        {
+          "heading": "2. 2027 Vergi İstisnası, Enflasyon Farkı ve TİS Süreci",
+          "body": "Ocak 2027 bordrolarında aylık toplam vergi istisnası 5.804,26 TL (5.478,15 TL GV + 326,11 TL DV) olarak uygulanır; aynı ayda maaş ve tediye ödendiğinde istisna mükerrer düşülmez. Yeni dönem KÇP ve işkolu TİS görüşmeleri sonuçlanana kadar mevcut TİS hükümleri devam etmektedir."
+        },
+        {
+          "heading": "3. Beklenen Resmi Kararlar",
+          "body": "Aralık TÜFE verisi sonrasında kesinleşecek 6 aylık enflasyon farkı, 2027 GİB Gelir Vergisi Genel Tebliği ve 6772 sayılı Kanun 2027 ilave tediye ödeme tarihleri resmi olarak yayımlandığında duyuru merkezine işlenecektir."
+        }
+      ],
+      "ctaLabel": "TİS & Maaş Ekranını Aç",
+      "ctaTab": "tis"
+    },
     {
       "id": "duyuru-2026-12-22-asgari-ucret-2027",
       "category": "duyuru",
