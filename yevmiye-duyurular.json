@@ -3,6 +3,27 @@
   "updatedAt": "2026-12-26T16:45:00+03:00",
   "items": [
     {
+      "id": "duyuru-2026-12-27-tesekkur-ve-destek",
+      "category": "duyuru",
+      "audience": "all",
+      "date": "2026-12-27",
+      "pinned": true,
+      "title": "İlginiz ve Geri Bildirimleriniz İçin Teşekkürler ❤️",
+      "summary": "Önerilerinizle Yevmiye+'ı birlikte geliştirmeye devam ediyoruz. Daha fazla arkadaşımıza ulaşmamız için Play Store'da puan ve yorumlarınızla destek olabilirsiniz.",
+      "sections": [
+        {
+          "heading": "Birlikte Daha İyiye",
+          "body": "Yevmiye+'ı kullanan, görüş ve önerilerini paylaşarak hesaplamalarımızı daha da iyileştirmemize katkı sağlayan herkese gönülden teşekkür ederiz. İlettiğiniz her geri bildirimi tek tek inceliyor ve güncellemelerimize yansıtıyoruz."
+        },
+        {
+          "heading": "Küçük Bir Desteğiniz Çok Değerli",
+          "body": "Uygulamamızın daha fazla çalışma arkadaşımıza ulaşabilmesi için Google Play'de birkaç saniyenizi ayırıp puan vermeniz ve kısa bir yorum bırakmanız bize büyük güç verir. Aşağıdaki butondan Diğer ekranının en altındaki 'Uygulamayı Oyla' adımına hemen ulaşabilirsiniz."
+        }
+      ],
+      "ctaLabel": "Diğer Ekranından Oyla ⭐",
+      "ctaTab": "ayarlar"
+    },
+    {
       "id": "duyuru-2026-12-26-v493-sigorta-ve-kcp-takvimi",
       "category": "duyuru",
       "audience": "worker_kcp",
@@ -47,19 +68,6 @@
         "4) Uygulama Güncellemesi: v4.8.4 sürümüyle 2027 vergi istisnaları ve kuruma özel şablonlu yeni Mutemet Bordro Hesabı modülü uygulamaya eklendi."
       ]
     },
-    {
-      "id": "duyuru-2026-12-21-tis-kullanim-rehberi",
-      "category": "duyuru",
-      "audience": "worker_kcp",
-      "date": "2026-12-21",
-      "pinned": true,
-      "title": "TİS & İşçi Maaş Ekranı Nasıl Kullanılır? (Hızlı Rehber)",
-      "summary": "Hesaba yatan net maaş ve %6 üzeri enflasyon farkı (şu an tahmini %4,5) girişiyle saniyeler içinde doğru hesaplama adımları.",
-      "body": [
-        "1) Şu Anki Net Maaş: Bordro detayıyla uğraşmanıza gerek yoktur. Banka hesabınıza en son yatan standart net maaşınızı (tediye ve ikramiye hariç) 'Şu Anki Net Maaş' kutusuna yazıp kurumunuzu ve bordro ayınızı seçin.",
-        "2) Enflasyon Farkı (%6 Üzeri Kısım): Bu alana toplam 6 aylık enflasyonu değil, toplu sözleşmedeki %6 dilimini aşan farkı yazın. Şu anki beklentiye göre tahmini fark %4,5 civarındadır (örneğin toplam enflasyon %10,5 ise buraya 4,5 yazılır).",
-        "3) Sözleşme Zammı ve Takvim: 'TİS Oranı Gir' seçeneğinden beklediğiniz yeni dönem zam oranlarını girerek zamlı net maaşınızı, geriye dönük toplu farkınızı ve tediye/ikramiye takviminizi hemen altta inceleyebilirsiniz."
-      ],
       "sections": [
         {
           "heading": "1. Şu Anki Net Maaş Girişi",
@@ -100,18 +108,6 @@
         }
       ]
     },
-    {
-      "id": "duyuru_kmh_akilli_kart_yedek",
-      "category": "duyuru",
-      "audience": "all",
-      "date": "2026-12-20",
-      "pinned": false,
-      "title": "KMH Faiz Kalkanı, Akıllı Kart Ödemesi ve Yedekleme İpuçları",
-      "summary": "Ay sonu eksi bakiye riskini önlemek ve verilerinizi güvenle taşımak için temel koruma adımları.",
-      "body": [
-        "Kart ödemelerinizi planlarken KMH (Ek Hesap) faiz yükünü azaltmak için Akıllı Öde önerilerini kontrol edebilirsiniz.",
-        "Uygulama çevrimdışı çalıştığı için cihaz değişikliği öncesinde Diğer sekmesinden JSON yedek dosyası almanız önerilir."
-      ],
       "sections": [
         {
           "heading": "KMH & Kart Dengesi",
@@ -205,17 +201,6 @@
         }
       ]
     },
-    {
-      "id": "hak_ozel_vergi_kidem_mesai",
-      "category": "haklar",
-      "audience": "private_sector",
-      "date": "2026-12-21",
-      "pinned": false,
-      "title": "Özel Sektör: Net/Brüt Maaş, Fazla Mesai (%50) ve Kıdem Tazminatı Esasları",
-      "summary": "Haftalık 45 saati aşan fazla mesai hesabı, vergi dilimi etkisi ve kıdem tazminatı tavanı hakkında temel bilgiler.",
-      "body": [
-        "Net anlaşmalı çalışanlarda vergi dilimi kaynaklı fark işverence karşılanırken, brüt anlaşmalı çalışanlarda yılın ikinci yarısında vergi dilimi artışıyla ele geçen net tutar değişebilir."
-      ],
       "sections": [
         {
           "heading": "Fazla Mesai ve Resmi Tatil",
