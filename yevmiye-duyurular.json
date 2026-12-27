@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T16:45:00+03:00",
+  "updatedAt": "2026-12-27T21:50:00+03:00",
   "items": [
     {
       "id": "duyuru-2026-12-27-tesekkur-ve-destek",
@@ -31,11 +31,6 @@
       "pinned": true,
       "title": "2027 KÇP / Enflasyon Takvimi ve v4.9.3 Bordro Yenilikleri",
       "summary": "v4.9.3 sürümüyle GVK Md. 63 hayat/şahıs sigortası vergi indirimi ve ileri tarihli kredi planlama eklendi; 6 aylık enflasyon farkı ve 2027 tediye takvimi takipte.",
-      "body": [
-        "1) GVK Md. 63 Sigorta Vergi İndirimi (v4.9.3): Ek Kazanç & Kesintiler bölümüne Hayat (%50) ve Şahıs/Özel Sağlık (%100) sigortası prim indirimi eklendi.",
-        "2) İleri Tarihli Kredi & Masraf Düşümü (v4.9.3): Kredi simülatörüne ileri başlangıç ayı ve dosya/sigorta masrafı düşülmüş net kasa girişi eklendi.",
-        "3) Enflasyon Farkı & 2027 Takvimi: 6 aylık kesin enflasyon farkı Ocak ilk haftasında Aralık TÜFE verisiyle, 2027 ilave tediye tarihleri ise Cumhurbaşkanı Kararı yayımlandığında netleşecektir."
-      ],
       "sections": [
         {
           "heading": "1. Hayat ve Şahıs Sigortası Vergi İndirimi (GVK Md. 63)",
@@ -61,152 +56,19 @@
       "pinned": true,
       "title": "📢 2027 Asgari Ücret Açıklandı: Maaşlara Vergi İstisnası Etkisi",
       "summary": "2027 asgari ücreti Net 36.521 TL (Brüt 42.965,88 TL) oldu. Ocak–Haziran aylık vergi istisnası 5.804,26 TL'ye yükseldi.",
-      "body": [
-        "1) 2027 Asgari Ücret: Net 36.521,00 TL (Brüt karşılığı: 42.965,88 TL) olarak açıklandı.",
-        "2) Maaşınıza Etkisi: Asgari ücret artışı toplu sözleşmeli çalışanların günlük yevmiyesine doğrudan zam eklemez; ancak her ay maaşınızdan düşülen vergi istisnasını büyütür.",
-        "3) 2027 Aylık Vergi İstisnası: Ocak–Haziran döneminde aylık toplam istisna 4.462 TL'den 5.804,26 TL'ye (+1.342 TL avantaj), Temmuz'da 6.586,61 TL'ye, Ağustos–Aralık döneminde ise 7.630,31 TL'ye çıkar. Ocak ayında vergi diliminin %15'e sıfırlanmasıyla birlikte enflasyon zammı öncesinde bile net maaşı yukarı taşır.",
-        "4) Uygulama Güncellemesi: v4.8.4 sürümüyle 2027 vergi istisnaları ve kuruma özel şablonlu yeni Mutemet Bordro Hesabı modülü uygulamaya eklendi."
-      ]
-    },
       "sections": [
         {
-          "heading": "1. Şu Anki Net Maaş Girişi",
-          "body": "Hesabınıza en son yatan standart aylık net maaşınızı (tediye veya ikramiye ödemeleri hariç) 'Şu Anki Net Maaş' kutusuna yazın, ardından kurumunuzu ve bordro ayınızı seçin."
-        },
-        {
-          "heading": "2. Enflasyon Farkı Nasıl Yazılır?",
-          "body": "Enflasyon kutusuna toplam enflasyonu değil, sözleşmedeki %6'lık dilimin üzerinde oluşan fark yüzdesini yazın. Şu anki tahmini fark %4,5 civarındadır (toplam 6 aylık enflasyon %10,5 gerçekleşirse %6 üzerindeki kısım olan 4,5 girilir)."
-        },
-        {
-          "heading": "3. Yeni Sözleşme Zammı ve Takvim",
-          "body": "'TİS Oranı Gir' sekmesinden yeni sözleşme zam tahmininizi girerek zamlı maaş, geriye dönük fark, 13 günlük tediye ve 30 günlük ikramiye hesabını tek ekranda görebilirsiniz."
+          "heading": "2027 Asgari Ücret ve Vergi İstisnası Özeti",
+          "paragraphs": [
+            "1) 2027 Asgari Ücret: Net 36.521,00 TL (Brüt karşılığı: 42.965,88 TL) olarak açıklandı.",
+            "2) Maaşınıza Etkisi: Asgari ücret artışı toplu sözleşmeli çalışanların günlük yevmiyesine doğrudan zam eklemez; ancak her ay maaşınızdan düşülen vergi istisnasını büyütür.",
+            "3) 2027 Aylık Vergi İstisnası: Ocak–Haziran döneminde aylık toplam istisna 4.462 TL'den 5.804,26 TL'ye (+1.342 TL avantaj), Temmuz'da 6.586,61 TL'ye, Ağustos–Aralık döneminde ise 7.630,31 TL'ye çıkar. Ocak ayında vergi diliminin %15'e sıfırlanmasıyla birlikte enflasyon zammı öncesinde bile net maaşı yukarı taşır.",
+            "4) Uygulama Güncellemesi: v4.8.4 sürümüyle 2027 vergi istisnaları ve kuruma özel şablonlu yeni Mutemet Bordro Hesabı modülü uygulamaya eklendi."
+          ]
         }
       ],
       "ctaLabel": "TİS & Maaş Ekranını Aç",
       "ctaTab": "tis"
-    },
-    {
-      "id": "upd_v478_kurumsal_panel",
-      "category": "guncelleme",
-      "audience": "all",
-      "date": "2026-12-21",
-      "pinned": false,
-      "title": "Yevmiye+ v4.7.8: Duyuru Merkezi ve Statüye Özel Haklar Rehberi",
-      "summary": "Mat antrasit tema, statünüze göre yalıtılmış haklar rehberi ve sıfır veri gönderen çevrimdışı duyuru altyapısı eklendi.",
-      "body": [
-        "Çalışma statünüze göre filtrelenen canlı duyurular, güncellemeler ve 'Haklar & Ne Nedir?' rehberleri eklendi.",
-        "Tüm finansal verileriniz yalnızca kendi telefonunuzda kalmaya devam eder; duyuru kontrolü dışarıya kişisel veya finansal veri göndermez."
-      ],
-      "sections": [
-        {
-          "heading": "Statünüze Özel İçerik",
-          "body": "Seçtiğiniz çalışma profiline (4/D Kamu İşçisi, Belediye/BİT, Memur veya Özel Sektör) göre yalnızca sizi ilgilendiren duyurular ve hak rehberleri listelenir."
-        },
-        {
-          "heading": "Tam Cihaz İçi Gizlilik",
-          "body": "Duyuru paneli salt okunur çalışır; maaş, kart veya bütçe verileriniz uzak sunuculara gönderilmez."
-        }
-      ]
-    },
-      "sections": [
-        {
-          "heading": "KMH & Kart Dengesi",
-          "body": "Hesap/Kart sekmesinden ek hesap limitinizi ve kart kesim tarihlerinizi güncel tutarak ay sonu nakit akışınızı daha net görebilirsiniz."
-        },
-        {
-          "heading": "Çevrimdışı Yedekleme",
-          "body": "Verileriniz buluta gönderilmediği için Diğer -> Veri Yedekle menüsünden düzenli aralıklarla telefonunuza yedek alabilirsiniz."
-        }
-      ]
-    },
-    {
-      "id": "hak_kcp_6772_ve_ckys",
-      "category": "haklar",
-      "audience": "worker_kcp",
-      "date": "2026-12-21",
-      "pinned": false,
-      "title": "4/D Kamu İşçisi: 52 Gün İlave Tediye ve 60 Gün TİS İkramiyesi Nedir?",
-      "summary": "6772 sayılı Kanun kapsamındaki 52 günlük devlet tediyesi ile 60 günlük TİS ikramiyesinin hesaplama esasları.",
-      "body": [
-        "52 günlük ilave tediye, 6772 sayılı Kanun kapsamında yılda 4 taksit (13'er gün) halinde çıplak brüt yevmiye üzerinden ödenir.",
-        "60 günlük TİS ikramiyesi ise toplu iş sözleşmesine bağlı olarak genellikle yılda 2 taksit (30'ar gün) halinde çıplak yevmiye üzerinden hesaplanır."
-      ],
-      "sections": [
-        {
-          "heading": "52 Gün İlave Tediye (4 x 13 Gün)",
-          "body": "Cumhurbaşkanı Kararı ile belirlenen tarihlerde yılda 4 taksit halinde ödenir. Yemek, yol ve sosyal yardımlar dahil edilmez; çıplak günlük brüt ücret esas alınır."
-        },
-        {
-          "heading": "60 Gün Sözleşme İkramiyesi (2 x 30 Gün)",
-          "body": "KÇP ve kurum toplu iş sözleşmesi hükümlerine göre belirlenen aylarda (örneğin Mart ve Eylül) çıplak yevmiye üzerinden SGK ve o ayki vergi dilimi kesilerek yatırılır."
-        }
-      ]
-    },
-    {
-      "id": "hak_kcp_gece_tatil_sendika",
-      "category": "haklar",
-      "audience": "worker_kcp",
-      "date": "2026-12-21",
-      "pinned": false,
-      "title": "4/D Gece Çalışması (20:00–06:00), Bayram Mesaisi ve Vergi Dilimi",
-      "summary": "Gece dönemi zam farkı, resmi tatil yevmiyesi ve kümülatif vergi dilimi geçişlerinin maaşa etkisi.",
-      "body": [
-        "İş Kanunu uyarınca 20:00 ile 06:00 saatleri arası gece dönemidir; TİS hükümlerine göre bu saatlerdeki fiili çalışmalara kurum sözleşmesindeki oranda (%8–%35) gece farkı uygulanır.",
-        "Yıl içinde kümülatif vergi matrahı arttıkça gelir vergisi dilimi %15'ten %20 ve %27'ye yükselir."
-      ],
-      "sections": [
-        {
-          "heading": "Gece Farkı Hesabı",
-          "body": "20:00–06:00 penceresine denk gelen mola düşülmüş fiili çalışma saatleri, kurum sözleşmenizdeki gece zam oranıyla çarpılarak brüt ücrete eklenir."
-        },
-        {
-          "heading": "Kümülatif Vergi Dilimi",
-          "body": "Asgari ücret gelir ve damga vergisi istisnası aylık maaş bordrosunda mahsup edilir; tediye ve ikramiye ayları matrahı hızlandırabilir."
-        }
-      ]
-    },
-    {
-      "id": "hak_muni_bit_kadrolu_farki",
-      "category": "haklar",
-      "audience": "muni",
-      "date": "2026-12-21",
-      "pinned": false,
-      "title": "Belediye Şirket İşçisi (BİT) ve Kadrolu İşçi Tediye / İkramiye Farkı",
-      "summary": "6772 sayılı Kanun ilave tediyesi ile belediye TİS ikramiyesi ve yemek kartı yan haklarının ayrımı.",
-      "body": [
-        "Kadrolu belediye işçileri 6772 sayılı Kanun kapsamındaki 52 günlük ilave tediyeden yararlanırken, belediye şirket (BİT) işçilerinde ikramiye gün sayısı kurumun kendi TİS sözleşmesiyle belirlenir."
-      ],
-      "sections": [
-        {
-          "heading": "TİS İkramiyesi ve Yan Haklar",
-          "body": "Belediye şirketlerinde ikramiye günleri, yakacak/bayram yardımları ve yemek kartı tutarları şirketin imzaladığı toplu iş sözleşmesine göre ayrı ayrı hesaplanır."
-        }
-      ]
-    },
-    {
-      "id": "hak_memur_14gun_aile_yardimi",
-      "category": "haklar",
-      "audience": "civil_servant",
-      "date": "2026-12-21",
-      "pinned": false,
-      "title": "Memur Maaş Zam Dönemleri, Enflasyon Farkı ve 14 Günlük Maaş Farkı",
-      "summary": "Ocak ve Temmuz toplu sözleşme zammı, enflasyon farkı ve 1–14 Ocak / Temmuz maaş farkı işleyişi.",
-      "body": [
-        "Memur maaşları Ocak ve Temmuz aylarında toplu sözleşme zammı ve önceki 6 aylık enflasyon farkı birleştirilerek güncellenir; ayın 1'i ile 14'ü arasındaki dönem için ayrıca 14 günlük maaş farkı hesaplanır."
-      ],
-      "sections": [
-        {
-          "heading": "Aile ve Çocuk Yardımı",
-          "body": "Çalışmayan eş ve çocuk sayısına göre aylık katsayı üzerinden hesaplanan aile yardımı ödeneği gelir vergisinden istisnadır."
-        }
-      ]
-    },
-      "sections": [
-        {
-          "heading": "Fazla Mesai ve Resmi Tatil",
-          "body": "4857 sayılı İş Kanunu'na göre haftalık 45 saati aşan çalışmalar %50 zamlı, resmi tatil çalışmaları ise ilave 1 günlük ücretle ücretlendirilir."
-        }
-      ]
     }
   ]
 }
