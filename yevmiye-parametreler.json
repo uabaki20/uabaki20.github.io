@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-28",
+  "minWageByYear": {
+    "2026": {
+      "gross": 33030,
+      "sgkCeiling": 247725,
+      "sgkCeilingMult": 7.5
+    },
+    "2027": {
+      "gross": 42965.88,
+      "net": 36521,
+      "sgkCeiling": 386694,
+      "sgkCeilingMult": 9
+    }
+  },
+  "taxTariffsByYear": {
+    "2026": {
+      "lim1": 190000,
+      "lim2": 400000,
+      "lim3": 1500000
+    },
+    "2027": {
+      "lim1": 240000,
+      "lim2": 500000,
+      "lim3": 1900000
+    }
+  },
+  "bankingRates": {
+    "kmhRate": 4.08,
+    "kmhOverdueRate": 4.38,
+    "effectiveDateLabel": "01.01.2027",
+    "cardTiersEffectiveFromYm": "2027-01",
+    "cardInterestTiers2027": [
+      {
+        "maxDebt": 40000,
+        "exclusiveMax": true,
+        "contractual": 3.08,
+        "overdue": 3.38
+      },
+      {
+        "maxDebt": 200000,
+        "exclusiveMax": false,
+        "contractual": 3.58,
+        "overdue": 3.88
+      },
+      {
+        "maxDebt": null,
+        "exclusiveMax": false,
+        "contractual": 4.08,
+        "overdue": 4.38
+      }
+    ],
+    "cardMinPayTiers2027": [
+      {
+        "minLimit": 200000,
+        "rate": 0.40
+      },
+      {
+        "minLimit": 50000,
+        "rate": 0.30
+      },
+      {
+        "minLimit": 0,
+        "rate": 0.20
+      }
+    ]
+  },
+  "publicHolidays": {
+    "2026-01-01": { "days": 1, "label": "Yılbaşı" },
+    "2026-03-19": { "days": 0.5, "label": "Ramazan Bayramı Arifesi" },
+    "2026-03-20": { "days": 1, "label": "Ramazan Bayramı (1. Gün)" },
+    "2026-03-21": { "days": 1, "label": "Ramazan Bayramı (2. Gün)" },
+    "2026-03-22": { "days": 1, "label": "Ramazan Bayramı (3. Gün)" },
+    "2026-04-23": { "days": 1, "label": "Ulusal Egemenlik ve Çocuk Bayramı" },
+    "2026-05-01": { "days": 1, "label": "Emek ve Dayanışma Günü" },
+    "2026-05-19": { "days": 1, "label": "Atatürk'ü Anma, Gençlik ve Spor Bayramı" },
+    "2026-05-26": { "days": 0.5, "label": "Kurban Bayramı Arifesi" },
+    "2026-05-27": { "days": 1, "label": "Kurban Bayramı (1. Gün)" },
+    "2026-05-28": { "days": 1, "label": "Kurban Bayramı (2. Gün)" },
+    "2026-05-29": { "days": 1, "label": "Kurban Bayramı (3. Gün)" },
+    "2026-05-30": { "days": 1, "label": "Kurban Bayramı (4. Gün)" },
+    "2026-07-15": { "days": 1, "label": "Demokrasi ve Milli Birlik Günü" },
+    "2026-08-30": { "days": 1, "label": "Zafer Bayramı" },
+    "2026-10-28": { "days": 0.5, "label": "Cumhuriyet Bayramı Arifesi" },
+    "2026-10-29": { "days": 1, "label": "Cumhuriyet Bayramı" },
+    "2027-01-01": { "days": 1, "label": "Yılbaşı" },
+    "2027-03-08": { "days": 0.5, "label": "Ramazan Bayramı Arifesi" },
+    "2027-03-09": { "days": 1, "label": "Ramazan Bayramı (1. Gün)" },
+    "2027-03-10": { "days": 1, "label": "Ramazan Bayramı (2. Gün)" },
+    "2027-03-11": { "days": 1, "label": "Ramazan Bayramı (3. Gün)" },
+    "2027-04-23": { "days": 1, "label": "Ulusal Egemenlik ve Çocuk Bayramı" },
+    "2027-05-01": { "days": 1, "label": "Emek ve Dayanışma Günü" },
+    "2027-05-15": { "days": 0.5, "label": "Kurban Bayramı Arifesi" },
+    "2027-05-16": { "days": 1, "label": "Kurban Bayramı (1. Gün)" },
+    "2027-05-17": { "days": 1, "label": "Kurban Bayramı (2. Gün)" },
+    "2027-05-18": { "days": 1, "label": "Kurban Bayramı (3. Gün)" },
+    "2027-05-19": { "days": 1, "label": "Kurban Bayramı (4. Gün) & 19 Mayıs Gençlik ve Spor Bayramı" },
+    "2027-07-15": { "days": 1, "label": "Demokrasi ve Milli Birlik Günü" },
+    "2027-08-30": { "days": 1, "label": "Zafer Bayramı" },
+    "2027-10-28": { "days": 0.5, "label": "Cumhuriyet Bayramı Arifesi" },
+    "2027-10-29": { "days": 1, "label": "Cumhuriyet Bayramı" }
+  },
+  "verifiedInstitutions": {},
+  "verifiedInstitutionPatches": {},
+  "officialUpdates": []
+}
