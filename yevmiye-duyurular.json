@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T21:50:00+03:00",
+  "updatedAt": "2026-12-29T16:48:01+03:00",
   "items": [
+    {
+      "id": "duyuru-2026-12-29-anlik-bildirim-ozelligi-aktif",
+      "category": "duyuru",
+      "audience": "all",
+      "audiences": [
+        "all"
+      ],
+      "date": "2026-12-29",
+      "pinned": true,
+      "banner": true,
+      "title": "🔔 Anlık Bildirim Özelliği Aktif!",
+      "summary": "Kesinleşen maaş, TİS, tediye ve mevzuat gelişmelerini anında öğrenmek için bildirimlerinizi açık tutun.",
+      "sections": [
+        {
+          "heading": "YENİ ÖZELLİK",
+          "paragraphs": [
+            "Yevmiye+ anlık bildirim sistemi devreye alındı. Bundan böyle kesinleşen resmi maaş katsayıları, TİS ve enflasyon farkları, ilave tediye ödeme tarihleri, vergi dilimi geçişleri ile kredi kartı/KMH faiz değişiklikleri çalışma statünüze uygun olarak anında telefonunuza bildirilecektir. Gereksiz bildirim gönderilmez; önemli gelişmeleri kaçırmamak için uygulamanızı güncel tutmanızı ve bildirimlerinizi açık bırakmanızı öneririz."
+          ]
+        }
+      ]
+    },
     {
       "id": "duyuru-2026-12-27-tesekkur-ve-destek",
       "category": "duyuru",
