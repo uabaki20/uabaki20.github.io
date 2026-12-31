@@ -1,7 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T16:48:01+03:00",
+  "updatedAt": "2026-12-31T23:10:49+03:00",
   "items": [
+    {
+      "id": "duyuru-2026-12-31-mutlu-yillar",
+      "category": "duyuru",
+      "audience": "all",
+      "audiences": [
+        "all"
+      ],
+      "date": "2026-12-31",
+      "pinned": true,
+      "banner": true,
+      "title": "✨ Mutlu Yıllar!",
+      "summary": "Yevmiye+'ı tercih ettiğiniz için gönülden teşekkür ederiz. Uygulamayı kusursuzlaştırmak adına son günlerde sıklaşan güncellemelerle verdiğimiz rahatsızlıktan dolayı özür dileriz; altyapımızı büyük oranda tamamladık. Sağlıklı ve bereketli bir 2027 dileriz!",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Değerli Yevmiye+ kullanıcılarımız, uygulamamızı kullanarak, görüşlerinizi paylaşarak ve bize güvenerek verdiğiniz destek için her birinize gönülden teşekkür ederiz.",
+            "Kurum bordrolarını, TİS hesaplamalarını ve bütçe takibini en sade, en doğru haline kavuşturmak için yoğun şekilde çalıştık. Bu süreçte üst üste yayınladığımız sık güncellemelerle verdiğimiz rahatsızlıktan dolayı içtenlikle özür dileriz. Güzel haber şu ki; kurum hesaplama motorlarımızı ve uygulama altyapımızı büyük oranda tamamladık. Bundan sonra yalnızca resmi zam, tediye ve mevzuat gelişmelerinde nokta atışı yeniliklerle yanınızda olacağız.",
+            "Yeni yılın size, ailenize ve tüm çalışma arkadaşlarınıza sağlık, huzur, mutluluk ve bereket getirmesini dileriz. İyi seneler!"
+          ]
+        }
+      ]
+    },
     {
       "id": "duyuru-2026-12-29-anlik-bildirim-ozelligi-aktif",
       "category": "duyuru",
