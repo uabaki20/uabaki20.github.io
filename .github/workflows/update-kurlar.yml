@@ -1,0 +1,36 @@
+name: Otomatik Altın ve Döviz Kurları Güncelle
+
+on:
+  schedule:
+    - cron: '12 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-rates:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu İndir
+        uses: actions/checkout@v4
+
+      - name: Node.js 20 Kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Güncel Altın & Döviz Kurlarını ve 365 Günlük Grafiği Çek
+        run: node scripts/update-kurlar.mjs
+
+      - name: Değişiklikleri Yayınla (yevmiye-kurlar.json)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add yevmiye-kurlar.json
+          if git diff --staged --quiet; then
+            echo "Kur verisi değişmedi."
+          else
+            git commit -m "Otomatik kur güncellemesi: $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi

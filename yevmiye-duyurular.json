@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T23:10:49+03:00",
+  "updatedAt": "2027-01-01T14:36:00+03:00",
   "items": [
+    {
+      "id": "duyuru-2027-01-01-v504-yevmiye-koc-yenilikleri",
+      "category": "guncelleme",
+      "audience": "all",
+      "audiences": [
+        "all"
+      ],
+      "date": "2027-01-01",
+      "pinned": true,
+      "banner": true,
+      "notify": false,
+      "silent": true,
+      "title": "🤖 Yevmiye+ v5.0.4 Yayında: Yeni Nesil Çevrimdışı Koç, Kamera Fiş Okuma ve Sesle İşlem",
+      "summary": "Sağ kenara mıknatıslı sade Yevmiye+ Koç, ek izin istemeyen kamera ile fiş okuma, sesle ileri tarihli işlem/taksit kaydı, banka SMS ayıklayıcı ve akıllı menü yönlendiricisi eklendi.",
+      "sections": [
+        {
+          "heading": "v5.0.4 İle Gelen Yenilikler",
+          "paragraphs": [
+            "• Çevrimdışı Kamera ile Fiş Okuma & Sesle İşlem: Uygulama telefonunuzdan ek kamera veya mikrofon izni istemeden fiş fotoğraflarından toplam tutarı cihaz içinde okur; Türkçe sesli veya yazılı ileri tarihli komutları ('15 şubatta 10 bin 3 taksitli gider gir', '45 bine 6 taksit telefon alsam?') anında taslağa çevirir.",
+            "• Banka SMS Ayıklayıcı & 12 Aylık Alım Simülatörü: Kopyalanan banka harcama veya FAST mesajlarından kalan limit ve tarih karmaşasını eleyip onaylı kayıt hazırlar; taksitli alışverişlerin 12 aylık nakit akışınıza ve KMH kalkanınıza etkisini simüle eder.",
+            "• Kapsam Korumalı Bordro Okuyucu: Özel Sektör ve listede olmayan serbest 4/D profillerinde e-Devlet/bordro görselinden otomatik parametre doldurma kısayolu eklendi (17 resmî TİS kurumunun kilitli sözleşme hesapları tam korunur).",
+            "• Sade Hazır Sorular & Akıllı Menü Rehberi: Yüzen Koç balonu menülerde gezerken sağ kenara zarifçe gizlenir; tam anlaşılamayan ifadelerde 'Bunu mu demek istediniz?' kartıyla sizi en yakın menüye tek dokunuşla yönlendirir."
+          ]
+        }
+      ],
+      "ctaLabel": "Durumum Ekranına Git",
+      "ctaTab": "ozet"
+    },
     {
       "id": "duyuru-2026-12-31-mutlu-yillar",
       "category": "duyuru",
